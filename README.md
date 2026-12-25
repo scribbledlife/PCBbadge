@@ -87,4 +87,4 @@ Upload [`phantom-badge-gerbers.zip`](phantom-badge-gerbers.zip) with:
 
 ---
 
-*Built for **Hack Club Phantom** — open source under the MIT vibe: learn, remix, and build your own!*
+*Built for **Hack Club Phantom** 
